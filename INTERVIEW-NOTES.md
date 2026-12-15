@@ -13,12 +13,12 @@
 # Day 2 Interview Notes
 
 ## 1. What locator priority do you follow?
-- I follow the given priority basd on what a user sees: getByRole, then getByLable, getByPlaceHolder, getByText and at last getbyTestId
+- I follow the given priority basd on what a user sees: getByRole, then getByLabel, getByPlaceHolder, getByText and at last getyTestId
 
 ## 2. What's the difference between getByRole, getByText, CSS and XPath?
 - The locator getByRole matches both the element type and its name
 - The locator getBytext matches any element showing that text
-- CSS is short to write and much readable and XPath can be used to match to the parent element but its very long and brittle
+- CSS is short to write and much readable and XPath can be used to match to the parent element but its very long and brittle. They depend on the page's internal structure and break when developers change the layout.
 
 ## 3. what's the difference between toHaveText and toContainText?
 - toHaveText needs a full match 
