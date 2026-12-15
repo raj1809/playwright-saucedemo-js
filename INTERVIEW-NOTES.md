@@ -9,3 +9,18 @@
 - It provides core functions like `test` and `expect` along with built-in fixtures like `page`.
 - It supports parallel test execution, automatic retries, and multi-browser projects out of the box.
 - It includes built-in debugging and reporting tools like UI mode, traces, and HTML reports.
+
+# Day 2 Interview Notes
+
+## 1. What locator priority do you follow?
+- I follow the given priority basd on what a user sees: getByRole, then getByLable, getByPlaceHolder, getByText and at last getbyTestId
+
+## 2. What's the difference between getByRole, getByText, CSS and XPath?
+- The locator getByRole matches both the element type and its name
+- The locator getBytext matches any element showing that text
+- CSS is short to write and much readable and XPath can be used to match to the parent element but its very long and brittle
+
+## 3. what's the difference between toHaveText and toContainText?
+- toHaveText needs a full match 
+- toContainText needs to match partially
+
